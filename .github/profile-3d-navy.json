@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-navy.svg",
+  "backgroundColor": "#0A1628",
+  "foregroundColor": "#DBE7FF",
+  "strongColor": "#9CC4FF",
+  "weakColor": "#6E86AD",
+  "radarColor": "#4F8CFF",
+  "growingAnimation": true,
+  "contribColors": ["#13284D", "#1E4A8A", "#2F6BC4", "#4F8CFF", "#9CC4FF"]
+}
